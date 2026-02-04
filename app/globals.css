@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #e8e8e8;
+  --foreground: #171717;
+  --gpay-blue: #1a73e8;
+  --gpay-light-blue: #e8f0fe;
+  --gpay-card-blue: #d3e3fd;
+  --gpay-purple: #7c4dff;
+  --gpay-teal: #00897b;
+  --gpay-pink: #e91e63;
+  --gpay-gray: #5f6368;
+  --gpay-light-gray: #f8f9fa;
+  --gpay-border: #dadce0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Custom scrollbar hide */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle shadow for cards */
+.gpay-shadow {
+  box-shadow: 0 1px 3px 0 rgba(60, 64, 67, 0.08), 0 4px 8px 3px rgba(60, 64, 67, 0.08);
+}
+
+/* Action button hover effect */
+.action-btn:active {
+  transform: scale(0.96);
+}
+
+/* Bottom nav active indicator */
+.nav-active {
+  background: var(--gpay-light-blue);
+}
